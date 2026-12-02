@@ -44,3 +44,9 @@ _study() {
   fi
 }
 compdef _study study
+alias homescreen='open vnc://taiyoyamada@ichironomacbook-pro'
+
+# Unity CLI
+. "/Users/yamadataiyou/.unity/env"
+
+alias claude='MCP_PROTOCOL_NEGOTIATION=legacy claude --dangerously-load-development-channels server:jobneko-channel'
