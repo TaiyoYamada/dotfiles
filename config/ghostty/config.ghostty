@@ -1,0 +1,136 @@
+# WezTerm と同じ内蔵 JetBrains Mono を使う。
+font-size = 13
+window-width = 160
+window-height = 32
+foreground = #f5f5f5
+background = #0b0b12
+background-opacity = 0.8
+# Ghostty の背景画像はペインごとに描画される。
+background-image = ~/Library/Application Support/com.mitchellh.ghostty/wezterm-background.png
+background-image-fit = stretch
+cursor-color = #cba6f7
+window-padding-x = 0
+window-padding-y = 0
+macos-titlebar-style = tabs
+macos-window-buttons = hidden
+confirm-close-surface = always
+
+# WezTerm と同じように、既定のキーバインドを外してから割り当てる。
+keybind = clear
+keybind = cmd+r=reload_config
+keybind = ctrl+shift+r=reload_config
+keybind = cmd+n=new_window
+keybind = ctrl+shift+n=new_window
+keybind = cmd+q=quit
+keybind = ctrl+shift+q=quit
+keybind = cmd+h=toggle_visibility
+keybind = ctrl+shift+h=toggle_visibility
+keybind = cmd+shift+m=toggle_maximize
+keybind = cmd+ctrl+w=toggle_window_float_on_top
+keybind = alt+enter=toggle_fullscreen
+keybind = ctrl+shift+p=toggle_command_palette
+keybind = ctrl+shift+l=inspector:toggle
+
+# タブ
+keybind = cmd+t=new_tab
+keybind = ctrl+shift+t=new_tab
+keybind = cmd+w=close_tab:this
+keybind = ctrl+shift+w=close_tab:this
+keybind = ctrl+tab=next_tab
+keybind = ctrl+shift+tab=previous_tab
+keybind = cmd+shift+[=previous_tab
+keybind = cmd+shift+]=next_tab
+keybind = cmd+{=previous_tab
+keybind = cmd+}=next_tab
+keybind = cmd+shift+{=previous_tab
+keybind = cmd+shift+}=next_tab
+keybind = ctrl+page_up=previous_tab
+keybind = ctrl+page_down=next_tab
+keybind = ctrl+shift+page_up=move_tab:-1
+keybind = ctrl+shift+page_down=move_tab:1
+keybind = cmd+1=goto_tab:1
+keybind = cmd+2=goto_tab:2
+keybind = cmd+3=goto_tab:3
+keybind = cmd+4=goto_tab:4
+keybind = cmd+5=goto_tab:5
+keybind = cmd+6=goto_tab:6
+keybind = cmd+7=goto_tab:7
+keybind = cmd+8=goto_tab:8
+keybind = cmd+9=last_tab
+keybind = ctrl+shift+digit_1=goto_tab:1
+keybind = ctrl+shift+digit_2=goto_tab:2
+keybind = ctrl+shift+digit_3=goto_tab:3
+keybind = ctrl+shift+digit_4=goto_tab:4
+keybind = ctrl+shift+digit_5=goto_tab:5
+keybind = ctrl+shift+digit_6=goto_tab:6
+keybind = ctrl+shift+digit_7=goto_tab:7
+keybind = ctrl+shift+digit_8=goto_tab:8
+keybind = ctrl+shift+digit_9=last_tab
+# 記号を Shift なしで入力できる配列でも使えるようにする。
+keybind = ctrl+!=goto_tab:1
+keybind = ctrl+@=goto_tab:2
+keybind = ctrl+#=goto_tab:3
+keybind = ctrl+$=goto_tab:4
+keybind = ctrl+%=goto_tab:5
+keybind = ctrl+^=goto_tab:6
+keybind = ctrl+&=goto_tab:7
+keybind = ctrl+*=goto_tab:8
+keybind = ctrl+(=last_tab
+
+# ペイン
+keybind = cmd+d=new_split:right
+keybind = cmd+shift+d=new_split:down
+keybind = ctrl+alt+shift+digit_5=new_split:right
+keybind = ctrl+alt+%=new_split:right
+keybind = ctrl+alt+shift+%=new_split:right
+keybind = ctrl+alt+"=new_split:down
+keybind = ctrl+alt+shift+"=new_split:down
+keybind = ctrl+alt+shift+quote=new_split:down
+keybind = ctrl+shift+arrow_left=goto_split:left
+keybind = ctrl+shift+arrow_right=goto_split:right
+keybind = ctrl+shift+arrow_up=goto_split:up
+keybind = ctrl+shift+arrow_down=goto_split:down
+# Ghostty のリサイズ単位はピクセル。
+keybind = ctrl+alt+shift+arrow_left=resize_split:left,1
+keybind = ctrl+alt+shift+arrow_right=resize_split:right,1
+keybind = ctrl+alt+shift+arrow_up=resize_split:up,1
+keybind = ctrl+alt+shift+arrow_down=resize_split:down,1
+keybind = ctrl+shift+z=toggle_split_zoom
+
+# コピー、検索、スクロール
+keybind = cmd+c=copy_to_clipboard:plain
+keybind = ctrl+shift+c=copy_to_clipboard:plain
+keybind = copy=copy_to_clipboard:plain
+keybind = cmd+v=paste_from_clipboard
+keybind = ctrl+shift+v=paste_from_clipboard
+keybind = paste=paste_from_clipboard
+keybind = cmd+f=start_search
+keybind = chain=search_selection
+keybind = ctrl+shift+f=start_search
+keybind = chain=search_selection
+keybind = performable:ctrl+n=navigate_search:next
+keybind = performable:ctrl+p=navigate_search:previous
+keybind = performable:escape=end_search
+keybind = shift+page_up=scroll_page_up
+keybind = shift+page_down=scroll_page_down
+# Ghostty の消去操作は表示中の画面にも適用される。
+keybind = cmd+k=clear_screen
+keybind = ctrl+shift+k=clear_screen
+
+# 文字サイズ
+keybind = cmd+==increase_font_size:1
+keybind = cmd++=increase_font_size:1
+keybind = ctrl+==increase_font_size:1
+keybind = ctrl+shift+==increase_font_size:1
+keybind = ctrl++=increase_font_size:1
+keybind = ctrl+shift++=increase_font_size:1
+keybind = cmd+-=decrease_font_size:1
+keybind = ctrl+-=decrease_font_size:1
+keybind = ctrl+shift+-=decrease_font_size:1
+keybind = ctrl+_=decrease_font_size:1
+keybind = ctrl+shift+_=decrease_font_size:1
+keybind = cmd+0=reset_font_size
+keybind = ctrl+0=reset_font_size
+keybind = ctrl+shift+0=reset_font_size
+keybind = ctrl+)=reset_font_size
+keybind = ctrl+shift+)=reset_font_size

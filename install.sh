@@ -41,6 +41,8 @@ backup_and_link "$DOTFILES_DIR/git/.gitignore_global" "$HOME/.gitignore_global"
 backup_and_link "$DOTFILES_DIR/config/starship.toml" "$HOME/.config/starship.toml"
 backup_and_link "$DOTFILES_DIR/config/wezterm/wezterm.lua" "$HOME/.config/wezterm/wezterm.lua"
 backup_and_link "$DOTFILES_DIR/config/wezterm/keybinds.lua" "$HOME/.config/wezterm/keybinds.lua"
+backup_and_link "$DOTFILES_DIR/config/ghostty/wezterm-background.png" "$HOME/Library/Application Support/com.mitchellh.ghostty/wezterm-background.png"
+backup_and_link "$DOTFILES_DIR/config/ghostty/config.ghostty" "$HOME/Library/Application Support/com.mitchellh.ghostty/config.ghostty"
 # Karabiner-Elements replaces karabiner.json on save, so link the whole directory.
 backup_and_link "$DOTFILES_DIR/config/karabiner" "$HOME/.config/karabiner"
 backup_and_link "$DOTFILES_DIR/config/nvim" "$HOME/.config/nvim"

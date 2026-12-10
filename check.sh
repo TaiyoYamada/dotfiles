@@ -5,7 +5,7 @@ DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$DOTFILES_DIR"
 
 bash -n install.sh bootstrap.sh check.sh vscode/install-extensions.sh macos/defaults.sh
-zsh -n zsh/.zprofile zsh/.zshrc zsh/aliases.zsh
+zsh -n zsh/.zprofile zsh/.zshrc zsh/*.zsh
 ruby -rjson -e 'JSON.parse(File.read(ARGV.fetch(0)))' config/karabiner/karabiner.json
 ruby -rjson -e 'JSON.parse(File.read(ARGV.fetch(0)))' vscode/settings.json
 ruby -ryaml -e 'YAML.safe_load(File.read(ARGV.fetch(0)))' config/gh/config.yml

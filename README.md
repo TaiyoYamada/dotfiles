@@ -1,7 +1,7 @@
 # dotfiles
 
-Personal macOS development environment for Zsh, Git, Starship, WezTerm,
-Karabiner-Elements, Neovim (LazyVim), VS Code, lazygit, gh,
+Personal macOS development environment for Zsh, Git, Starship, WezTerm, Ghostty,
+Google Japanese Input, Karabiner-Elements, Neovim (LazyVim), VS Code, lazygit, gh,
 and macOS defaults. Shell tooling includes fzf, zoxide, and git-delta.
 
 ## Setup
@@ -29,6 +29,14 @@ Optional setup steps can also be run independently:
 
 Existing configuration files are moved to `~/.dotfiles-backup/<timestamp>`
 before symbolic links are created.
+
+Ghostty loads its settings and background image from links in
+`~/Library/Application Support/com.mitchellh.ghostty/`.
+
+On a new Mac, if Google Japanese Input is missing from the input menu after
+bootstrap, add it under System Settings → Keyboard → Text Input → Edit.
+Your input source selection, personal dictionary, and conversion history
+are stored on each Mac.
 
 After installation, edit `~/.gitconfig.local` with your Git identity. Put
 machine-specific configuration and secrets in `~/.zshrc.local`; neither local
