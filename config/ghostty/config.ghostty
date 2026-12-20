@@ -1,5 +1,7 @@
 # WezTerm と同じ内蔵 JetBrains Mono を使う。
 font-size = 13
+# 指定しないと、最初に描いた日本語の文字しだいで BIZ UDGothic や BIZ UDMincho になる。
+font-codepoint-map = U+3000-U+30FF,U+3400-U+4DBF,U+4E00-U+9FFF,U+F900-U+FAFF,U+FF00-U+FFEF=Hiragino Sans
 window-width = 160
 window-height = 32
 foreground = #f5f5f5
