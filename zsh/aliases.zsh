@@ -14,6 +14,7 @@ alias la='ls -la'
 alias lt='tree -L 2'
 alias c.='code .'
 alias v='nvim'
+alias cafe='caffeinate -di'
 
 # Git and GitHub
 alias ga='git add'
